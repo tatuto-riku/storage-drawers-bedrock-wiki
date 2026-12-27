@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>互換性 - Storage Drawers for Bedrock Wiki</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icons/storagedrawers__oak_full_drawers_4.png">
+<link rel="alternate" hreflang="en" href="en/compatibility.html"><script>(function(){var k="sdwiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="ja"){var a=document.querySelector('link[rel=alternate][hreflang="en"]');if(a)location.replace(a.href+location.hash)}})();
+function scLang(l){try{localStorage.setItem("sdwiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="メニュー">☰</button>
+<div class="lang-switch" role="group" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="on" lang="ja">日本語</span><a href="en/compatibility.html" hreflang="en" lang="en" onclick="scLang('en')">English</a></div><nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="assets/icons/storagedrawers__oak_full_drawers_4.png" alt="" loading="lazy"><span>Storage Drawers<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">トップ</a></li><li><a href="drawers.html">ドロワー</a></li><li><a href="upgrades.html">アップグレード</a></li><li><a href="keys.html">鍵</a></li><li><a href="controller.html">コントローラー</a></li><li><a href="compacting.html">圧縮ドロワー</a></li><li><a href="framing.html">フレーム付き</a></li><li><a href="recipes.html">レシピ一覧</a></li><li class="cur"><a href="compatibility.html">互換性</a></li><li><a href="faq.html">困ったとき</a></li><li><a href="gallery.html">ギャラリー</a></li></ul></nav><main><h1>互換性</h1><p class="lead"><a href="https://tatuto-riku.github.io/refined-storage-bedrock-wiki/index.html">Refined Storage 統合版</a> を同じワールドに入れると、ドロワーとストレージネットワークをつなげて使えます。設定はいりません。</p><div class="toc"><a href="#overview">つなぎ方</a><a href="#devices">つなげる機械</a><a href="#rules">鍵とアップグレード</a><a href="#limits">対応していないこと</a><a href="#others">ほかのアドオン</a></div><section id="overview"><h2>つなぎ方</h2><figure class="drawing"><img src="assets/gallery/compat.png" alt="コントローラー I/O に外部ストレージを 1 つ付けた例。つながったドロワーの中身がすべてグリッドに並ぶ" loading="lazy"><figcaption>コントローラー I/O に外部ストレージを 1 つ付けた例。つながったドロワーの中身がすべてグリッドに並ぶ</figcaption></figure>
+                    <ul>
+                        <li><b>Storage Drawers 統合版 1.0.0</b> 以降と <b>Refined Storage 統合版 1.0.1</b> 以降を、同じワールドに入れてください。</li>
+                        <li><a class="item" href="controller.html#controller"><img class="ic" src="assets/icons/storagedrawers__controller.png" alt="" loading="lazy"><span>ドロワーコントローラー</span></a>か<a class="item" href="controller.html#controller_io"><img class="ic" src="assets/icons/storagedrawers__controller_io.png" alt="" loading="lazy"><span>ドロワーコントローラー IO</span></a>につなぐと、<b>つながったドロワー全部</b>をまとめて使えます。ドロワーに直接つなぐと、そのブロックだけを使います。</li>
+                        <li>ハーフ、圧縮、フレーム付きも含めて、すべての種類のドロワーに対応しています。</li>
+                    </ul></section><section id="devices"><h2>つなげる機械</h2><figure class="drawing"><img src="assets/gallery/compat_devices.png" alt="左から外部ストレージ、インポーター、エクスポーター、オートクラフター。それぞれドロワーに付けた例" loading="lazy"><figcaption>左から外部ストレージ、インポーター、エクスポーター、オートクラフター。それぞれドロワーに付けた例</figcaption></figure>
+                    <p><b>しゃがみながらドロワーをクリックして置く</b>と、ドロワーの方を向きます。</p>
+                    <table><tr><th>機械</th><th>ドロワーに対する動き</th></tr>
+                        <tr><td>外部ストレージ</td><td>ドロワーをネットワークの倉庫にします。グリッドから出し入れできます。</td></tr>
+                        <tr><td>インポーター</td><td>ドロワーの中身をネットワークへ取り込みます。</td></tr>
+                        <tr><td>エクスポーター</td><td>選んだアイテムをネットワークからドロワーへ送ります。</td></tr>
+                        <tr><td>オートクラフター</td><td>処理パターンの材料を、向いているドロワーへ送ります。</td></tr></table></section><section id="rules"><h2>鍵とアップグレード</h2><ul>
+                        <li><b>ロック</b>した引き出しには、空でも決まったアイテムしか入りません。</li>
+                        <li><b>一時停止中</b>のドロワーは対象になりません。</li>
+                        <li><b>ヴォイドアップグレード</b>があると、入りきらない分は消えます。</li>
+                        <li><b>クリエイティブ自動販売アップグレード</b>があると、いくら取り出しても減りません。</li>
+                        <li><b>圧縮ドロワー</b>は、塊・インゴット・ブロックなど、どの形でも出し入れできます。</li>
+                        <li>エンチャントや名前、中身のあるアイテムもそのまま保たれます。</li>
+                    </ul></section><section id="limits"><h2>対応していないこと</h2><ul>
+                        <li>枠取り台にはつながりません。</li>
+                        <li>破壊器は Storage Drawers のブロックを壊しません。</li>
+                        <li>創造器は、中身のあるドロワーと、素材を付けたフレーム付きドロワーを置きません。</li>
+                    </ul></section><section id="others"><h2>ほかのアドオン</h2><p>ほかのアドオンの装置がドロワーへ直接アイテムを入れたときは、1 秒以内に引き出しへしまい、入らない分は前に落とします。装置から<b>取り出す</b>ことはできません。間にホッパーとチェストを置いてください。</p></section><p class="next"><a href="faq.html">困ったとき →</a></p><footer>このサイトはアドオンのファイルから生成されています。非公式の移植であり、原作の開発チームとは関係ありません。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>

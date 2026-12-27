@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tatuto-riku.github.io/storage-drawers-bedrock-wiki/sitemap.xml
